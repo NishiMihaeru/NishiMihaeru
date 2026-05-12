@@ -1,16 +1,36 @@
-## Hi there 👋
+## Михаил Ковальчук
 
-<!--
-**NishiMihaeru/NishiMihaeru** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Аналитик данных | SQL, Python, BI
 
-Here are some ideas to get you started:
+Тбилиси, Грузия · Открыт к удалённым позициям
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### Стек
+
+**Языки и инструменты:** SQL · Python (pandas, NumPy) · DAX · Power Query  
+**BI:** DataLens · Power BI · Excel  
+**Базы данных:** PostgreSQL · опыт с ETL-процессами и проектированием витрин данных  
+**Источники данных:** Яндекс Метрика · GA4 · Яндекс Директ · Google Ads · VK Ads · Telegram Ads · CoMagic · Calltouch  
+**Контроль версий:** Git · GitHub
+
+---
+
+### Опыт
+
+**Аналитик данных @ JetStat** — SaaS-платформа маркетинговой аналитики (2025 — настоящее время)
+
+Подключаю интеграции с рекламными кабинетами и системами веб-аналитики, строю ETL-процессы, проектирую витрины данных и разрабатываю интерактивные дашборды в DataLens и Power BI. За год работы реализовал 25+ проектов, включая комплексное решение из 21 дашборда для сети отелей АМАКС.
+
+---
+
+### Проекты
+
+Скоро: учебные проекты по маркетинговой аналитике, веб-аналитике и e-commerce.
+
+---
+
+### Связаться
+
+📧 nishimihaeru@gmail.com  
+📱 +7 (919) 358-03-77
